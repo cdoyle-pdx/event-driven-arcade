@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.7
+
+- “I love the smell of napalm in the morning.” — Lt. Col. Kilgore, *Apocalypse Now* (1979)
+- “Some men just want to watch the world burn.” — Alfred Pennyworth, *The Dark Knight* (2008)
+- “Snakes. Why'd it have to be snakes?” — Indiana Jones, *Raiders of the Lost Ark* (1981)
+- “Mother of mercy, is this the end of Rico?” — Rico Bandello, *Little Caesar* (1931)
+- “The horror! The horror!” — Kurtz, *Heart of Darkness* (1899)
+- “I see dead people.” — Cole Sear, *The Sixth Sense* (1999)
+
 ## v2.0.6
 
 - “Do a barrel roll!” — Peppy Hare, *Star Fox 64* (1997)
