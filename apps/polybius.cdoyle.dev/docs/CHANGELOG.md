@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.8
+
+- “Better is half a loaf than no bread.” — John Heywood, *A Dialogue of Proverbs* (1546)
+- “Brevity is the soul of wit.” — Polonius, *Hamlet*, William Shakespeare (c. 1600)
+- “Now you see it, now you don't.” — magician's patter (traditional)
+- “Gentlemen, you can't fight in here! This is the War Room!” — President Merkin Muffley, *Dr. Strangelove* (1964)
+- “Play it, Sam. Play ‘As Time Goes By.’” — Ilsa Lund, *Casablanca* (1942)
+- “Without music, life would be a mistake.” — Friedrich Nietzsche, *Twilight of the Idols* (1889)
+
 ## v2.0.7
 
 - “I love the smell of napalm in the morning.” — Lt. Col. Kilgore, *Apocalypse Now* (1979)
